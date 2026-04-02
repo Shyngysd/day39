@@ -1,0 +1,19 @@
+# Coverage configuration for dart test coverage
+
+coverage-exclude-lines:
+  # Have to be placed after library, imports.
+  - "^\\s*//\\s*coverage:ignore-file"
+  # Have to be placed before function/class declaration, more narrowly
+  - "^\\s*//\\s*coverage:ignore-next-line"
+
+# Files to exclude from coverage
+coverage-exclude-files:
+  - "^test/"
+  - "^.dart_tool/"
+  - "**/main.dart"
+
+# Minimum coverage threshold percentages
+minimum-coverage:
+  lines: 80
+  functions: 80
+  branches: 75
